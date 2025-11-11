@@ -1,0 +1,5 @@
+city,temp,feels_like,humidity,pressure,wind_speed,weather_main
+Pune,26.3,26.3,32,1012,0.82,Clear
+Delhi,25.0,24.4,31,1011,2.57,Haze
+Mumbai,29.9,29.1,35,1011,3.6,Smoke
+Chennai,28.8,33.2,74,1010,3.1,Clouds

@@ -1,0 +1,19 @@
+pandas>=1.5
+numpy
+requests
+pyyaml
+pytz
+python-dateutil
+sqlalchemy
+scikit-learn
+joblib
+matplotlib
+seaborn
+flask
+fastapi
+uvicorn
+mypy
+black
+pyspark==3.4.0   # optional, for local pySpark testing
+pyarrow
+pandas-gbq        # optional if using BigQuery later

@@ -1,0 +1,11 @@
+openweathermap:
+  api_key: "dfcf77a67b580253b92e43e4b2353e99"
+  base_url: "https://api.openweathermap.org/data/2.5/weather"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+
+fetch:
+  cities: ["Pune", "Mumbai", "Delhi", "Bangalore", "Chennai"]
+  units: "metric"
