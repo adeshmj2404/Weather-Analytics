@@ -1,6 +1,4 @@
-Perfect 👍 since you’ve completed your **MongoDB + Power BI Weather Analysis Dashboard Project**, here’s a complete **professional `README.md`** file for your GitHub repository — written in a recruiter/client-friendly format 👇
 
----
 
 # 🌦️ Weather Data Analysis Dashboard
 
@@ -127,19 +125,5 @@ Ensure MongoDB BI Connector is properly configured:
 3. Start the MongoDB BI Connector.
 4. Open Power BI → Connect to MongoDB via ODBC → Import your dataset.
 5. Open the provided `.pbix` file to view the dashboard.
-
----
-
-## 📬 Contact
-
-For queries or collaboration, feel free to reach out:
-📧 **[your email here]**
-🌐 **[your LinkedIn or Portfolio link here]**
-
----
-
-## 🏆 Acknowledgment
-
-Special thanks to **open data communities** and the **MongoDB + Power BI integration** team for enabling seamless analytics workflows.
 
 ---
